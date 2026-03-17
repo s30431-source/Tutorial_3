@@ -6,7 +6,7 @@
         public string Name { get; set; }
         public bool IsAvailable { get; set; } = true;
 
-        protected Equipment(string name)
+        protected Equipment(string id, string name)
         {
             Id = Guid.NewGuid().ToString().Substring(0, 5); 
             Name = name;
