@@ -2,13 +2,13 @@
 {
     public abstract class Equipment
     {
-        public string Id { get; set; }
-        public string Name { get; set; } 
-        public bool IsAvailable { get; set; } = true; 
+        public string Id { get; private set; }
+        public string Name { get; set; }
+        public bool IsAvailable { get; set; } = true;
 
-        protected Equipment(string id, string name)
+        protected Equipment(string name)
         {
-            Id = id;
+            Id = Guid.NewGuid().ToString().Substring(0, 5); 
             Name = name;
         }
     }
